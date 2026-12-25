@@ -1,12 +1,16 @@
 # ObsidianSys — Software Engineering, QA Testing & Cybersecurity
 
-Welcome to **ObsidianSys**. I design multi-language Android & Web applications, automate workflows with Python on Linux, and provide professional QA testing & web security auditing.
+Welcome to the official GitHub profile of **ObsidianSys**. I build offline-first, multi-language Android & Web applications, Python CLI automation tools, and deliver thorough QA & web security auditing services.
 
-### Core Capabilities
-- **Mobile & Web Development:** HTML5, CSS3, Vanilla JS, Capacitor Android (`.AAB`), Liquid Glass UI, 9-language LTR/RTL localization (including Arabic).
-- **QA & Crowdtesting:** Functional testing, edge-case bug hunting, network resilience, and multi-device verification (Linux Mint & Android).
-- **Cybersecurity & Networking:** OWASP web auditing, security headers, Python CLI automation, and MikroTik network administration.
+### Featured Repositories & Solutions
+1. **ObsidianSec-Audit** — Zero-dependency Python CLI tool for DNS reconnaissance and OWASP HTTP security header grading.
+2. **ObsidianSys Portfolio (Liquid Glass UI)** — Live at https://github.io showcasing development, QA testing, and cybersecurity services.
+3. **CashPro Multi-Language Suite** — Offline commercial inventory & credit management mobile app supporting 9 languages (including Arabic RTL).
 
-### Official Portfolio & Contact
-- **Website:** [https://github.io](https://github.io)
-- **Email:** obsidiansys.official@gmail.com
+### Technical Stack
+- **Systems & CLI:** Linux Mint, Zsh/Bash, Python 3, Git/GitHub CLI
+- **Web & Mobile:** HTML5, CSS3, Vanilla JS, Capacitor Android (.AAB), Firebase
+- **QA & Security:** Functional & Edge-Case Testing, OWASP Auditing, MikroTik Networking
+- **Languages:** French (Native) | English (Certified) | Arabic (LTR/RTL)
+
+Contact: obsidiansys.official@gmail.com | Portfolio: https://github.io
